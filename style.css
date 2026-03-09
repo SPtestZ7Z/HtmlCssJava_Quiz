@@ -1,0 +1,133 @@
+/* ─── Reset & Base ─────────────────────────────────────────────────────────── */
+/* 'box-sizing: border-box' makes sizing more predictable */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;   /* centres horizontally */
+    align-items: center;       /* centres vertically */
+    min-height: 100vh;         /* full viewport height */
+}
+
+/* ─── Quiz Card ────────────────────────────────────────────────────────────── */
+#quiz-container {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 24px;
+    color: #2d3748;
+}
+
+/* ─── Question ─────────────────────────────────────────────────────────────── */
+#question-number {
+    color: #718096;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+#question-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2d3748;
+    margin-bottom: 24px;
+}
+
+/* ─── Answer Buttons ───────────────────────────────────────────────────────── */
+#answer-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.answer-btn {
+    padding: 12px 20px;
+    border: 2px solid #cbd5e0;
+    border-radius: 8px;
+    background: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.answer-btn:hover {
+    background: #ebf4ff;
+    border-color: #63b3ed;
+}
+
+/* Green highlight for correct answer */
+.answer-btn.correct {
+    background: #c6f6d5;
+    border-color: #38a169;
+    color: #276749;
+}
+
+/* Red highlight for wrong answer */
+.answer-btn.wrong {
+    background: #fed7d7;
+    border-color: #e53e3e;
+    color: #822727;
+}
+
+/* ─── Next Button ──────────────────────────────────────────────────────────── */
+#next-btn {
+    padding: 12px 32px;
+    background: #4299e1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#next-btn:hover {
+    background: #2b6cb0;
+}
+
+/* ─── Results ──────────────────────────────────────────────────────────────── */
+#results-area h2 {
+    font-size: 1.8rem;
+    color: #2d3748;
+    margin-bottom: 12px;
+}
+
+#result-message {
+    font-size: 1.1rem;
+    color: #4a5568;
+    margin-bottom: 24px;
+}
+
+#restart-btn {
+    padding: 12px 32px;
+    background: #48bb78;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#restart-btn:hover {
+    background: #2f855a;
+}
+
+/* ─── Utility ──────────────────────────────────────────────────────────────── */
+/* Used by JavaScript to hide/show sections */
+.hidden {
+    display: none;
+}
